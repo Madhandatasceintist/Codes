@@ -1,5 +1,5 @@
 # Customer Churn Prediction
-
+madhan kumar project 
 ## Project Overview
 This project predicts whether a telecom customer will churn (leave the company) using classic machine learning models. It includes data preprocessing, exploratory analysis, training multiple models, evaluation, and a prediction script for new data.
 
